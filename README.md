@@ -83,34 +83,34 @@ Can a Mamdani fuzzy inference system provide a more effective and operationally 
 
 | Date | Task |
 |------|------|
-| Feb 2025 | Topic selection and initial literature review |
-| Mar 2025 | Chapter 1 — Introduction (motivation, RQ, scope) |
-| Mar 2025 | Chapter 2 — Theoretical Background (Smart Waste, IoT, VRP, Fuzzy Logic, Mamdani FIS) |
-| Apr 2025 | Chapter 3 — Problem Analysis & Methodology |
-| Apr 2025 | FIS model design: 3 inputs, 48-rule base, output variable |
-| Apr 2025 | 4-zone city spatial model + travel distance model |
-| Apr 2025 | 8 evaluation metrics defined (incl. km/tonne, CO₂/tonne) |
-| Apr 2025 | All 14 Python classes designed |
-| May 2025 | Progress presentation prepared |
+| Feb 2026 | Topic selection and initial literature review |
+| Mar 2026 | Chapter 1 — Introduction (motivation, RQ, scope) |
+| Mar 2026 | Chapter 2 — Theoretical Background (Smart Waste, IoT, VRP, Fuzzy Logic, Mamdani FIS) |
+| Apr 2026 | Chapter 3 — Problem Analysis & Methodology |
+| Apr 2026 | FIS model design: 3 inputs, 48-rule base, output variable |
+| Apr 2026 | 4-zone city spatial model + travel distance model |
+| Apr 2026 | 8 evaluation metrics defined (incl. km/tonne, CO₂/tonne) |
+| Apr 2026 | All 14 Python classes designed |
+| May 2026 | Progress presentation prepared |
 
 ### 🔄 In Progress
 
 | Target Date | Task |
 |-------------|------|
-| Jun 2025 | Chapter 4 — Model Design & Implementation (Python code) |
-| Jun 2025 | MF parameterisation + control surface visualisations |
-| Jun 2025 | CityGenerator with draw_city() visualisation |
-| Jun 2025 | Nearest Neighbor router + shift capacity enforcement |
+| Jun 2026 | Chapter 4 — Model Design & Implementation (Python code) |
+| Jun 2026 | MF parameterisation + control surface visualisations |
+| Jun 2026 | CityGenerator with draw_city() visualisation |
+| Jun 2026 | Nearest Neighbor router + shift capacity enforcement |
 
 ### 📋 Planned
 
 | Target Date | Task |
 |-------------|------|
-| Jul 2025 | Chapter 5 — Simulation & Evaluation (4 scenarios × 10 runs) |
-| Jul 2025 | Sensitivity analysis on MF parameters |
-| Aug 2025 | Chapter 6 — Discussion & Practical Implications |
-| Aug 2025 | Chapter 7 — Conclusion |
-| Sep 2025 | Final revisions + submission |
+| Sep 2026 | Chapter 5 — Simulation & Evaluation (4 scenarios × 10 runs) |
+| Sep 2026 | Sensitivity analysis on MF parameters |
+| Oct 2026 | Chapter 6 — Discussion & Practical Implications |
+| Nov 2026 | Chapter 7 — Conclusion |
+| Nov-Dec 2026 | Final revisions + submission |
 
 ---
 
@@ -139,7 +139,7 @@ python src/simulation/city_generator.py
 
 ## 📬 Contact
 
-**Student:** [Your Name]  
-**Email:** [your.email@uniba.sk]  
-**Supervisor:** doc. RNDr. Dušan Guller, PhD. — [guller@fmph.uniba.sk](mailto:guller@fmph.uniba.sk)  
+**Student:** Adrian Kyska
+**Email:** kyska11@uniba.sk
+**Supervisor:** doc. RNDr. Dušan Guller, PhD. 
 **Institution:** FMFI UK Bratislava
